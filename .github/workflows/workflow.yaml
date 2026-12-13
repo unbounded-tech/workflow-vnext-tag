@@ -133,8 +133,8 @@ jobs:
           ubi --version
           echo "$(pwd)/.vnext/bin" >> "$GITHUB_PATH"
         env:
-          UBI_BOOTSTRAP_REVISION: 88c2ce36af284e675921dc00f9aafcbd49129883 # v0.13.0
-          TAG: v0.13.0
+          UBI_BOOTSTRAP_REVISION: 618f33f1a48f062c7399dce5cf1be4e13ba5cef1 # v0.14.0
+          TAG: v0.14.0
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Install vnext
